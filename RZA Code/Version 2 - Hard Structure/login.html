@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Login</title>
+</head>
+
+<nav>
+    <img src="images/logo.png" alt="logo" id="logo">
+    <a href="home.html">Home</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="aboutUs.html">About Us</a>
+    <img src="images/login.png" alt="login" id="login">
+    <a href="login.html">Login</a>
+</nav>
+
+<body>
+
+         <!-- Main login section -->
+    <section id="loginSection">
+        <h1>Enter your username and password to log in to your account.</h1>
+
+
+        <form method="POST" id="loginForm" onsubmit="return auth()">
+
+            <formData>
+
+                <p1 for="username">Username:</p1>
+                <input type="username" id="username" name="username" required>
+            </formData>
+
+            <formData>
+                <p1 for="password">Password:</p1>
+                <input type="password" id="password" name="password" required>
+            </formData>
+
+            <input type="submit" value="Log In">
+        </form>
+
+        <!-- Logout form -->
+        <form method="POST" id="logoutForm" action="scripts/logout.php">
+            <form>
+                <p>Already Logged in? Log out here</p>
+                <input type="submit" name="action" value="logout">
+            </form>
+        </form>
+    </section>
+
+    <!-- Side link to registration page -->
+    <aside id="aside_1">
+        <a href="registerPage.html">Don't have an account? Register here:</a>
+    </aside>
+
+        <footer>
+            <div id="text_1">
+                <u id="contact">Contact Us</u>
+                <t>Phone Number: +44 7911826697</t>
+                <t>Email: rigetzooadventures@admin.com</t>
+            </div>
+
+            <div id="text_2">
+                <u id="legal">Legal Page</u>
+                <t>Cookies Policy</t>
+                <t>Legislations</t>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>

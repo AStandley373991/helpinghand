@@ -1,0 +1,31 @@
+table, td, th, tr {
+    border: 1px solid white;
+    padding: 5px;
+    border-collapse: collapse;
+
+}
+
+table {
+    width: 100%;
+
+}
+
+tr:nth-child(odd) {
+    background-color: rgb(144, 202, 51);
+}
+
+#column1, #column2 , #column3, #column4 {
+    width: 25%;
+}
+
+@media (max-width: 1400px) {
+    img {
+        width: 125px;
+    }
+}
+
+@media (max-width: 400px) {
+    img {
+        width: 65px;
+    }
+}

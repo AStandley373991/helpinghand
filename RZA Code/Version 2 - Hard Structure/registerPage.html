@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Register</title>
+</head>
+
+<nav>
+    <img src="images/logo.png" alt="logo" id="logo">
+    <a href="home.html">Home</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="aboutUs.html">About Us</a>
+    <img src="images/login.png" alt="login" id="login">
+    <a href="login.html">Login</a>
+</nav>
+
+<body>
+    
+<div id="appContainer">
+        <section id="section_2">
+            <h1>Create your account.</h1>
+
+           
+
+            <form action="scripts/registerSecure.php" method="post" id="registerForm">
+
+                
+                <formData>
+                    <label for="username">Username:</label>
+                    
+                    <input type="username" id="username" name="username" onblur="checkUsername(this)" maxlength="24">
+                    
+                </formData>
+
+                <formData>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" onblur="return validate_profile()" required
+                        minlength="8" maxlength="24">
+                </formData>
+
+                <formData>
+                    <label for="confirmPassword">Confirm:</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword"
+                        onblur="return validate_profile()" required minlength="8" maxlength="24">
+                </formData>
+
+                <formData>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required maxlength="">
+                </formData>
+
+                <formData>
+                    <!-- label 'for' should match input id; currently label uses for="username" but input id="name" -->
+                    <label for="username">Name:</label>
+                    <!-- input type should be "text" for names; "username" is not a valid type -->
+                    <input type="username" id="name" name="name" required>
+                </formData>
+
+                <formData>
+                    <label for="dob">Date of birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </formData>
+
+                <input type="submit" value="Sign Up">
+            </form>
+        </section>
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+#app_container {
+    display: flex;
+    flex: 1 1 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    font: 'Wingdings', 'Helvetica', 'Arial', 'sans-serif';
+    font-size: 24px;
+}
+
+section {
+    font-size: 30px;
+    border-radius: 15px 15px 15px 15px;
+    margin: 10px;
+    padding: 10px;
+    background-color: #bdb4b4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 750px;
+    height: 1000px;
+}
+
+#section1 {
+    font-size: 30px;
+    border-radius: 15px 15px 15px 15px;
+    margin: 10px;
+    padding: 10px;
+    background-color: #bdb4b4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 750px;
+    height: 1000px;
+}
+
+
+nav {
+    padding: 10px;
+    font-size: 12px;
+    flex: 1 0 50%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-weight: bold;
+    background-color: #78cc52;
+    align-content: center;
+    align-items: center;
+    overflow: hidden;
+    height: 80px;
+}
+
+nav a {
+    text-align: center;
+    padding: 10px;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    color: black;
+    /* text color */
+    justify-content: center;
+    font-size: 18px;
+
+}
+
+footer {
+    background-color: #78cc52;
+    color: black;
+    display: flex;
+    justify-content: space-evenly;
+    width: auto;
+    height: 80px;
+}
+
+footer a {
+    color: #000000;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    width: 140px;
+    margin: auto;
+}
+
+#login {
+    display: flex;
+    align-items: center;
+    width: 70px;
+    margin: 20px;
+    margin-left: auto;
+}
+
+#contactUs {
+    display: flex;
+    color: #000000;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    font-size: 23px;
+}
+
+#legalPage {
+    display: flex;
+    color: #000000;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    font-size: 23px;
+}
+
+#registerForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}

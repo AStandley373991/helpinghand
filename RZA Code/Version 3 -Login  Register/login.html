@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/RZA_favicon.png">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="scripts/client.js"></script>
+    <title>Login</title>
+</head>
+
+
+
+
+<nav>
+    <img src="images/logo.png" alt="logo" id="logo">
+    <a href="home.html">Home</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="aboutUs.html">About Us</a>
+    <img src="images/login.png" alt="pfp" id="pfp">
+    <a class="active" href="login.html" id="login_link">Login</a>
+</nav>
+
+<body onload="authenticated()">
+    <div class="app_container0">
+
+        <!-- Main login section -->
+        <section id="loginSection">
+            <h1>Enter your username and password to log in to your account.</h1>
+
+            <form method="post" action="scripts/login.php" onsubmit="return auth()" id="loginForm">
+
+                <formData>
+
+                    <label for="username">Username:</label>
+                    <input type="username" id="username" name="username" required>
+                </formData>
+
+                <formData>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </formData>
+
+                <input type="submit" value="Log In">
+            </form>
+
+            <!-- Logout form -->
+            <form method="POST" id="logoutForm" action="scripts/logout.php">
+                <form>
+                    <p>Already Logged in? Log out here</p>
+                    <input type="submit" name="action" value="logout">
+                </form>
+            </form>
+
+
+            <a href="registerPage.html">Don't have an account? Register here:</a>
+        </section>
+    </div>
+
+    <footer>
+        <div id="contactUs">
+            <a href="contactUs.html"><u id="contact">Contact Us</u></a>
+            <t>Phone Number: +44 7911826697</t>
+            <t>Email: rigetzooadventures@admin.com</t>
+
+        </div>
+
+        <div id="legalPage">
+            <a href="legalPage.html"><u id="legal">Legal Page</u></a>
+            <t>Cookies Policy</t>
+            <t>Legislations</t>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+#app_container {
+    display: flex;
+    flex: 1 1 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    font: 'Wingdings', 'Helvetica', 'Arial', 'sans-serif';
+    font-size: 24px;
+}
+
+section {
+    font-size: 30px;
+    border-radius: 15px 15px 15px 15px;
+    margin: 10px;
+    padding: 10px;
+    background-color: #b4b4b4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 750px;
+    height: 1000px;
+}
+
+#section1 {
+    font-size: 30px;
+    border-radius: 15px 15px 15px 15px;
+    margin: 10px;
+    padding: 10px;
+    background-color: #b4b4b4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 750px;
+    height: 1000px;
+}
+
+#loginSection {
+    background-color: #b4b4b4;
+    border-width: 2px;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    width: auto;
+}
+
+nav {
+    padding: 10px;
+    font-size: 12px;
+    flex: 1 0 50%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-weight: bold;
+    background-color: #78cc52;
+    align-content: center;
+    align-items: center;
+    overflow: hidden;
+    height: 80px;
+}
+
+nav a {
+    text-align: center;
+    padding: 10px;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    color: black;
+    /* text color */
+    justify-content: center;
+    font-size: 18px;
+
+}
+
+footer {
+    background-color: #fbd6d6;
+    color: black;
+    display: flex;
+    justify-content: space-evenly;
+    width: auto;
+    height: 80px;
+}
+
+footer a {
+    color: #000000;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    width: 140px;
+    margin: auto;
+}
+
+#login {
+    display: flex;
+    align-items: center;
+    width: 70px;
+    margin: 20px;
+    margin-left: auto;
+}
+
+#loginForm {
+    display: flex;
+    max-width: 300px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 52px;
+}
+
+#logoutForm{
+    display: flex;
+    width: auto;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+#registerForm{
+    background-color: #b4b4b4;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+#text_1 {
+    display: flex;
+    color: #000000;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+#text_2 {
+    display: flex;
+    color: #000000;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact {
+    margin-top: 1px;
+}
+
+#legal {
+    margin-top: 1px;
+}

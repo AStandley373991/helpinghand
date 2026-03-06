@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/RZA_favicon.png">
+    <link rel="stylesheet" href="style/style.css">
+    <script src="scripts/client.js"></script>
+    <title>Register</title>
+</head>
+
+<nav>
+    <img src="images/logo.png" alt="logo" id="logo">
+    <a href="home.html">Home</a>
+    <a href="bookings.html">Bookings</a>
+    <a href="aboutUs.html">About Us</a>
+    <img src="images/login.png" alt="pfp" id="pfp">
+    <a class="active" href="login.html" id="login_link">Login</a>
+</nav>
+
+<body onload="authenticated()">
+
+    <div class="app_container0">
+
+        <section id="registerSection">
+            <h1>Create your account.</h1>
+
+
+
+            <form id="registerForm" method="post" action="scripts/register.php">
+
+
+                <formData>
+                    <label for="username">Username:</label>
+                    <input class="valid" type="username" id="username" name="username" required="" maxlength="24"
+                        onblur="checkusername(this)">
+
+                </formData>
+
+                <formData>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="8" maxlength="24">
+                </formData>
+
+                <formData>
+                    <label for="confirmPassword">Confirm:</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword"
+                        onblur="return validate_password()" required minlength="8" maxlength="24">
+                </formData>
+
+                <formData>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required maxlength="">
+                </formData>
+
+                <formData>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </formData>
+
+                <formData id="dob">
+                    <label for="date_of_birth">Date of birth:</label>
+                    <input type="date" id="date_of_birth" name="date_of_birth" required>
+                </formData>
+
+                <input type="submit" value="Register" id="register_button">
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <div id="contactUs">
+            <a href="contactUs.html"><u id="contact">Contact Us</u></a>
+            <t>Phone Number: +44 7911826697</t>
+            <t>Email: rigetzooadventures@admin.com</t>
+
+        </div>
+
+        <div id="legalPage">
+            <a href="legalPage.html"><u id="legal">Legal Page</u></a>
+            <a href="cookiePolicy.html"><u id="cookies">Cookies Policy</u></a>
+            <a href="legislation.html"><u id="legislations">Legislations</u></a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
